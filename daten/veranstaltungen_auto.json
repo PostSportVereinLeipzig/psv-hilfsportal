@@ -6,22 +6,24 @@
    "quelle": "ssb-veranstaltungen",
    "name": "SSB Leipzig: Jahresplan Veranstaltungen",
    "url": "https://www.ssb-leipzig.de/leistungen/veranstaltungen/jahresplan-1/",
-   "ok": true,
+   "ok": false,
+   "fehler": "Datum nicht lesbar: 'Anfang Juli'",
    "anzahl": 12
   },
   {
    "quelle": "ssb-bildung",
    "name": "SSB Leipzig: Jahresplan Aus- und Weiterbildung",
    "url": "https://www.ssb-leipzig.de/leistungen/aus-und-weiterbildung/jahresplan-1/",
-   "ok": true,
-   "anzahl": 40
+   "ok": false,
+   "fehler": "Datum nicht lesbar: 'n.n.'",
+   "anzahl": 34
   },
   {
    "quelle": "ssb-kurstabellen",
    "name": "SSB Leipzig: Kurstermine und Anmeldebeginn",
    "url": "https://www.ssb-leipzig.de/leistungen/aus-und-weiterbildung/",
    "ok": true,
-   "anzahl": 8
+   "anzahl": 6
   },
   {
    "quelle": "lsb-landesjugendspiele",
